@@ -35,7 +35,20 @@ If the focus on inter-room movements is the issue then the metres recorded will 
 
 And both those predictions could show up - if true - on different days. On one day one's movements could be the movements between the rooms and little else and on these days an inhuman stride length could become evident - if the M400 was very poor at reliably capturing all the steps walked indoors. And yet on other days the M400 might exhibit more complete recording of the steps AND movements within rooms, not between them, might be more prominent - results in lower metre per step figures.
 
+<img alt="Histogram of metres per step binned per 0.05 - 7 values between 1 and 1.2, 5 values clustered between 0.7 - the outdoor value - and 0.9, and a strong contingent, 14 values between 0.35 and 0.65" src="/assets/img/uploads/histogram_metres_per_step.png">
+
 What happens: based on the full dataset and the histogram for the starting point data only the M400 is moderately less reliable indoors - seen as days when the metres per step figure is around 1m and on occasions is up to 1.2m. But for someone my height a metre is a very large stride but not ridiculous as taking a big step forward - but taken together with the figures approaching 1.2m a step are clearly a sign the M400 can fail to detect some steps indoors.
+
+### Steps per metre recorded (for mostly indoor activity)
+
+<figure><img alt="" src="/assets/img/uploads/steps_per_metre.png"><figcaption>Steps per metre. Note the ellipse filled with dots representing metres recorded clustered around 100 yet varying amounts of steps - most likely explanation (given consistency outdoors) is the movements recorded do not fully capture the movement that M400 is counting steps for. Also note empty ellipse one would expect to have filled with a dot or two if it was possible to walk three or four hundred metres but only have the M400 record say a half or a third of the steps.</figcaption></figure>
+
+
+### Metres per step (for mostly indoor activity) - the ratio one would use to convert steps counted into metres walked
+<figure><img alt="" src="/assets/img/uploads/metres_per_step.png"><figcaption>Metres per step. Note the ellipse circling metres recorded clustered around 100 yet varying amounts of steps - most likely explanation (given consistency outdoors) is the movements recorded in diary do not fully capture the movement that M400 is counting steps for. Again note the empty ellipse that would likely have a few dots in or near it if the recorded movement was high yet somehow the M400 was really bad at capturing the movement indoors with any consistency.</figcaption></figure>
+
+
+The empty ellipses in these figures signal areas where we might expect a dot (not many but one or two) where the movements in diary record several hundred metres of movement yet very few steps get recorded - giving very high metres per step statistics. This does not happen to a ridiculous degree (the ellipses are empty) - instead it happens to a moderate degree - those histogram values with at or above 1m per step.
 
 However what is a lot more evident is the prediction about the focus on room movements. There are multiple days when the movements recorded at point of starting outdoor trip were around 100m - however that translated to between 100 and nearly 300 steps recorded depending on the day. While I will reduce my stride length when very ill the likely explanation is movements within rooms not recorded boosting the step count on the M400 while, as within a room, not getting recorded in the diary. When the indoor movements give 0.35m per step yet the outdoor trip is 0.71m a step the likely explanation is a bit of unrecorded movement within a room (rather than me shuffling about inside).
 
