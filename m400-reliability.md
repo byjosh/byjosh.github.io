@@ -6,34 +6,36 @@ I kept a diary (late October to late December 2026) and was noting movement betw
 
 The other data source of course is the Polar M400 fitness watch (ankle-worn - so typing movements for instance are not detected as steps).
 
-The data was collected both in context of indoor movement - and a regular short (sub 200m one way) outdoor tip.
+The data was collected both in context of indoor movement - and a regular short (sub 200m one way) outdoor trip.
 The step count was captured as photos of the M400 on the appropriate screen:
  * at the start of the outdoor trip,
- * at the midpoint destination (where I'd turn around and go head back) - only on some days
- *  and the end (about to go back indoors).
+ * at the midpoint destination - point of turning around to head back (unlike photos at start and end midpoint ones taken only on some days)
+ * and the end (about to go back indoors).
 
 ## The statistics
 
-Thus there is: metres (calculated from the recorded movement in diary using those standardised reference distances for the movement), steps at each journey point where recorded, the ratio of metres and steps - as metres per step, and given the indoor outdoor distinction and the known outdoor router it was possible to calculate metres per step just for the outdoor section.
+Thus there is: metres (calculated from the recorded movement in diary using those standardised reference distances for the movement), steps at each journey point where recorded, the ratio of metres and steps - as metres per step, and given the indoor/outdoor distinction and the known outdoor route it was possible to calculate metres per step just for the outdoor section.
 
 ## The results
-The full dataset is at the bottom of this page.
-Then there is the subset recorded at the start of the outdoor trip - which hence gives metres per step just for indoor activities - and it is this metric - compared to metres per step for outdoor trip which is of interest.
+The full dataset is at the bottom of this page - including metres per step calculate just for the outdoor trip.
+Before the full dataset there is the subset using data recorded at the start of the outdoor trip - which hence gives metres per step just for indoor activities - and it is this metric - compared to metres per step for outdoor trip which is of interest.
 
 ## Analysis
-Looking at the metres per step just for the outdoor trip - the final column in the full dataset it is obvious that is is quite reliable. Where there are separate figures for the outward and return leg of the outdoor trip the outward figure is a bit higher - but they are clustered strongly around 0.69m per step.
+Looking at the metres per step just for the outdoor trip (the final column in the full dataset) it is obvious that is is quite reliable. Where there are separate figures for the outward and return leg of the outdoor trip the outward figure is a bit higher - but they are clustered strongly around 0.69m per step.
 
-This reliability reflects two things: 1) I am following an extremely similar route outdoors each trip (so the standardised reference distance used will have constant, and one would hope realistic ratio to the actual distance walked) and 2) the reliability of the M400 itself under these conditions - i.e. evaluated for fairly continuous walking of a distance a bit under 200m it gives reliable results.
+This reliability reflects two things: 1) I am following an extremely similar route outdoors each trip (so the standardised reference distance used will have a constant, and one would hope realistic ratio to the actual distance walked) and 2) the reliability of the M400 itself under these conditions - i.e. evaluated for fairly continuous walking of a distance a bit under 200m it gives reliable results.
 
-The situation with the indoor measurements are bit different. The first issue of course is the shorter more discontinuous movements of walking indoors (instead of regular strides one has to stop to navigate doors, stairs, picking up objects one might want to take to another room etc.) so might be less easy for a consumer fitness watch to capture/estimate every step reliably. The other issue is that focus on inter-room movements. So if one goes to the living room, stays there and tends to the fire or tidies the room or something without leaving the room only the trip into, and eventually out of the living room would be recorded.
+The situation with the indoor measurements are a bit different. There could be step recording issues or movement recording issues:
+ * the step recording issue could be that the shorter more discontinuous movements of walking indoors (instead of regular strides one has to stop to navigate doors, stairs, picking up objects one might want to take to another room etc.) might make it less easy for a consumer fitness watch to capture every step reliably,
+ * the movement recording issue (really a diary writing issue) is that aforementioned focus on inter-room movements in the diary - not movements within a room. So if one goes to the living room, stays there and tends to the fire or tidies the room or something like that without leaving the room only the trip into, and eventually out of the living room would be recorded.
 
-Fortunately these two issues give predictions in opposite directions and the availability of the outdoor metres per step statistic allows us some idea of what is happening.
+Fortunately these two issues give predictions in opposite directions and the availability of the outdoor metres per step statistic gives us a reference point to compare with and get some idea of what is happening.
 
-If the M400 was extremely bad at recording indoor steps then both the metres per step indoors should be larger than that 0.69m per step average for outdoors - and at some points it should show inhuman stride lengths. E.g. if 0.69m is a normal stride length for me but indoors the M400 recorded only a third of the steps then the metres per step figure should show up as say 2m metres per step in some cases.
+If the M400 was extremely bad at recording indoor steps then both the metres per step indoors should be larger than that 0.69m per step average for outdoors - and at some points it should show inhuman stride lengths. E.g. if 0.69m is a normal stride length for me but indoors the M400 recorded only a third of the steps then the metres per step figure should show up as say 2m metres per step in some cases. As we'll see in the graphics - there are some larger stride lengths but not the inhuman ones (instead one sees empty ellipses circling where I looked but found no evidence for the latter hypothesis of extreme unreliability leading to inhuman stride lengths).
 
-If the focus on inter-room movements is the issue then the metres recorded will stay fixed but the step count may increase - leading to low metres per step figures. E.g. this would happen if one went to the living room and then stayed there some time and moved about the living room - more steps on the step counter - but not in the diary.
+If the focus on inter-room movements is the issue then the metres recorded will stay fixed but the step count may increase - leading to low metres per step figures. E.g. this would happen if one went to the living room and then stayed there some time and moved about the living room - more steps on the step counter - but not in the diary. This prediction does show up in the graphics below - as the dots highlighted with an ellipse.
 
-And both those predictions could show up - if true - on different days. On one day one's movements could be the movements between the rooms and little else and on these days an inhuman stride length could become evident - if the M400 was very poor at reliably capturing all the steps walked indoors. And yet on other days the M400 might exhibit more complete recording of the steps AND movements within rooms, not between them, might be more prominent - results in lower metre per step figures.
+And in theory both those predictions could show up - if true - on different days. On one day one's movements could be the movements between the rooms and little else and on these days an inhuman stride length could become evident - if the M400 was very poor at reliably capturing all the steps walked indoors (but we do not see that). And yet on other days the M400 might exhibit more complete recording of the steps AND movements within rooms, not between them, might be more prominent - resulting in lower metre per step figures (we see this).
 
 <img alt="Histogram of metres per step binned per 0.05 - 7 values between 1 and 1.2, 5 values clustered between 0.7 - the outdoor value - and 0.9, and a strong contingent, 14 values between 0.35 and 0.65" src="/assets/img/uploads/histogram_metres_per_step.png">
 
